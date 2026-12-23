@@ -1,7 +1,7 @@
 /* Shared by the home page and the privacy policy. Contrast, focus, text size and reflow follow WCAG 2.2 AA. */
 @font-face { font-family:"Atkinson Hyperlegible Next"; src:url(fonts/AtkinsonHyperlegibleNext.ttf) format("truetype"); font-weight:200 800; font-display:swap; }
-:root { color-scheme:light dark; --bg:#f1f5f3; --fg:#0f2427; --dim:#4a6063; --line:#cedad6; --link:#9c3420; }
-@media (prefers-color-scheme:dark) { :root { --bg:#0c1719; --fg:#f0f5f2; --dim:#a0b5b5; --line:#264044; --link:#ff9d86; } }
+:root { color-scheme:light dark; --bg:#ffffff; --fg:#1b2027; --dim:#5b6573; --line:#dde2e8; --link:#1f6fd6; }
+@media (prefers-color-scheme:dark) { :root { --bg:#111418; --fg:#e8ecf1; --dim:#98a2b0; --line:#2c333d; --link:#6fb0ff; } }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--fg); font:1.125rem/1.6 "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-wrap:break-word; }
 header, main, footer { max-width:44rem; margin:0 auto; padding:0 1.25rem; }
